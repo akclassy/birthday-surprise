@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Birthday Rosy 🎂</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= INTRO ================= -->
+<section id="intro" class="active">
+    <div class="card">
+        <h1>🎉 Happy Birthday Bishnupriya 🎉</h1>
+        <h2>(Rosy 💖)</h2>
+        <p>
+            Today is not a normal day.<br>
+            This page is made only for you.
+        </p>
+        <button onclick="next('messages')">Start the Magic ✨</button>
+    </div>
+</section>
+
+<!-- ================= MESSAGES ================= -->
+<section id="messages">
+    <div class="card">
+        <h2>💫 Surprise Messages</h2>
+        <p id="msg"></p>
+
+        <button id="msgBtn" onclick="nextMessage()">Next Message</button>
+        <br><br>
+
+        <button id="toGiftsBtn" onclick="next('gifts')" style="display:none;">
+            Proceed to Gifts 🎁
+        </button>
+    </div>
+</section>
+
+<!-- ================= GIFTS ================= -->
+<section id="gifts">
+    <div class="card">
+        <h2>🎁 Special Gifts For You</h2>
+        <p id="gift"></p>
+
+        <button id="giftBtn" onclick="nextGift()">Open Next Gift</button>
+        <br><br>
+
+        <button id="toLetterBtn" onclick="next('letter')" style="display:none;">
+            Read Letter 💌
+        </button>
+    </div>
+</section>
+
+<!-- ================= LETTER ================= -->
+<section id="letter">
+    <div class="card">
+        <h2>💌 A Letter For You</h2>
+        <p id="letterText"></p>
+
+        <!-- Music + Slideshow (works after you add files) -->
+        <button onclick="toggleMusic()">Play Music 🎵</button>
+
+        <div class="slideshow">
+            <img id="slide" src="photo1.jpg" alt="Memory">
+        </div>
+
+        <br>
+        <button onclick="nextLine()">Continue</button>
+        <br><br>
+
+        <button onclick="next('end')">Final Surprise 🎂</button>
+    </div>
+</section>
+
+<!-- ================= END / CAKE ================= -->
+<section id="end">
+    <div class="card">
+        <h1>🎂 Cut the Cake Rosy 🎂</h1>
+
+        <div class="cake" onclick="cutCake()"></div>
+
+        <p>Tap the cake to cut it 🍰</p>
+        <p><strong>— Gudu 💙</strong></p>
+    </div>
+</section>
+<!-- ================= FINAL MESSAGE ================= -->
+<section id="final">
+    <div class="card">
+        <h1>🎉 Once Again, Happy Birthday 🎉</h1>
+        <p>
+            Some moments don’t need many words.<br>
+            This was one of them.
+        </p>
+        <p>
+            Stay happy. Stay you.<br>
+            The best is yet to come.
+        </p>
+        <p><strong>— Gudu 💙</strong></p>
+    </div>
+</section>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
